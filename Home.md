@@ -1,0 +1,3 @@
+ O SISM é um sistema web integrado a um protótipo de medidor de energia elétrica para o monitoramento do consumo em eletrodomésticos. Os dados de medição são auferidos e enviados via rede de comunicação para o sistema, que apresenta ao usuário informações em tempo real sobre consumo e tarifação, auxiliando-o na tomada de decisão sobre o uso de energia elétrica em sua residência. Assim, essa ferramenta pretende assistir o usuário para o uso consciente e sustentável de energia elétrica.
+
+O SISM é tema do artigo "SISM: Software e Medidor Inteligente para Acompanhamento do Consumo Residencial de Energia Elétrica" disponível em: https://doi.org/10.5753/wcama.2019.6431](https://doi.org/10.5753/wcama.2019.6431)
